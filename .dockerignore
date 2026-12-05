@@ -1,0 +1,21 @@
+# Exclude virtual environments, secrets, local state DBs, caches, and large reports from Docker context
+.git
+.pytest_cache
+__pycache__
+*.pyc
+*.pyo
+.venv
+*/.venv
+node_modules
+Frontend/node_modules
+Frontend/dist
+*.db
+*.db-journal
+*.sqlite
+.env
+*.env
+!*.env.example
+ollama_models
+REPORTS
+*.md
+audit_backup_*
